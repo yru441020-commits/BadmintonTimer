@@ -1,0 +1,15 @@
+{
+  "name": "Badminton Timer",
+  "short_name": "Timer",
+  "start_url": "./taiama-.html",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Timer">
+  <title>Badminton Timer</title>
+  <link rel="stylesheet" href="taima-.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">BADMINTON TRAINING</p>
+      <h1>INTERVAL TIMER</h1>
+      <p>TRAIN HARD. PLAY SMART.</p>
+    </header>
+
+    <section class="timer-card">
+      <p id="phase">READY</p>
+      <div id="time">00:30</div>
+      <p id="round">SET 0 / 8</p>
+      <div class="progress">
+        <div id="progress"></div>
+      </div>
+    </section>
+
+    <section class="settings">
+      <h2>TRAINING SETTINGS</h2>
+      <label>練習時間（秒）
+        <input id="work" type="number" min="1" value="30">
+      </label>
+      <label>休憩時間（秒）
+        <input id="rest" type="number" min="0" value="10">
+      </label>
+      <label>セット数
+        <input id="sets" type="number" min="1" value="8">
+      </label>
+    </section>
+
+    <section class="controls">
+      <button id="start">START</button>
+      <button id="reset">RESET</button>
+      <button id="skip">NEXT</button>
+    </section>
+
+    <p id="message">準備ができたらSTART！</p>
+  </main>
+
+  <script src="taima-.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
+</body>
+</html>
